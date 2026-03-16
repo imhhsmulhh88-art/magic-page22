@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Magic Page</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+.container{
+margin-top:100px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+background:#28a745;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+img{
+margin-top:20px;
+max-width:300px;
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Pay ₹2 to See the Magic</h2>
+
+<!-- Add your QR code -->
+<img src="qrcode.png" style="display:block">
+
+<br><br>
+
+<button onclick="showMagic()">I Paid</button>
+
+<br><br>
+
+<!-- Funny image -->
+<img id="magicImage" src="funny.jpg">
+
+</div>
+
+<script>
+function showMagic(){
+document.getElementById("magicImage").style.display="block";
+}
+</script>
+
+</body>
+</html>
